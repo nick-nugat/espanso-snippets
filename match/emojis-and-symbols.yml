@@ -15,6 +15,16 @@ matches:
       - ";solid-heart"
       - ";s-heart"
     replace: "♥" 
+  - trigger: ";star"
+    replace: "☆"
+  - triggers:
+      - ";sstar"
+      - ";solidstar"
+      - ";solid-star"
+      - ";s-star"
+    replace: "★"
+  - trigger: ";4star"
+    replace: "✧"
   
   - trigger: ";eyes"
     replace: "👀"
