@@ -1,11 +1,11 @@
 matches:
-  # - trigger: ";time"
-  #   replace: "{{time}}"
-  #   vars:
-  #     - name: time
-  #       type: date
-  #       params:
-  #         format: "%H:%M"
+  - trigger: ";time"
+    replace: "{{time}}"
+    vars:
+      - name: time
+        type: date
+        params:
+          format: "%H:%M"
 
   - triggers:
     - ";today"
