@@ -6,9 +6,22 @@ matches:
     replace: "💀"
   - trigger: ";shrug"
     replace: "🤷‍♂️"
+  - trigger: ";relieved"
+    replace: "😌"
+  - trigger: ";smirk"
+    replace: "😏"
+  - trigger: ";pensive"
+    replace: "😔"
+  - trigger: ";peace"
+    replace: "✌️"
 
+    
   - trigger: ";heart"
     replace: "♡"
+  - triggers:
+      - ";smallheart"
+      - ";small-heart"
+    replace: "𖹭" 
   - triggers:
       - ";sheart"
       - ";solidheart"
@@ -23,8 +36,19 @@ matches:
       - ";solid-star"
       - ";s-star"
     replace: "★"
-  - trigger: ";4star"
+
+  - triggers: 
+      - ";4star"
+      -  ";diamond"
     replace: "✧"
+  - triggers:
+      - ";s4star"
+      - ";solid4star"
+      - ";sdiamond"
+      - ";soliddiamond"
+      - ";s-diamond"
+      - "solid-diamond"
+    replace: "✦" 
   
   - trigger: ";eyes"
     replace: "👀"
