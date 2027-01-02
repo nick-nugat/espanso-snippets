@@ -1,0 +1,5 @@
+matches:
+  - trigger: ";h5"
+    replace: "<h5>$|$</h5>" # the $|$ places the cursor in between the tags
+  - trigger: ";bling"
+    replace: "˗ˋˏ $|$ ˎˊ˗"
